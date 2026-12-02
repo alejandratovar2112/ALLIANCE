@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alliance | Seguridad personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">✧</div>
+                <div>
+                    <h1>ALLIANCE</h1>
+                    <span>SEGURIDAD PERSONAL</span>
+                </div>
+            </div>
+
+            <p class="menu-title">MENÚ PRINCIPAL</p>
+
+            <nav class="navigation" aria-label="Menú principal">
+                <button class="nav-button active" data-page="inicio">
+                    <span>⌂</span> Inicio
+                </button>
+
+                <button class="nav-button" data-page="ubicacion">
+                    <span>⌖</span> Mi ubicación
+                </button>
+
+                <button class="nav-button" data-page="contactos">
+                    <span>♡</span> Contactos
+                </button>
+
+                <button class="nav-button" data-page="alerta">
+                    <span>✧</span> Alerta
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="footer-star">✦</div>
+                <p>Tu tranquilidad,<br>nuestra prioridad.</p>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <span class="top-label">ALLIANCE / APP</span>
+
+                <div class="profile" id="btn-mi-espacio"
+                     role="button" tabindex="0"
+                     aria-label="Abrir Mi espacio">
+                    <div class="profile-circle">A</div>
+                    <span>Mi espacio</span>
+                </div>
+            </header>
+
+            <!-- INICIO -->
+            <section class="page active" id="inicio">
+                <div class="welcome">
+                    <p class="eyebrow">UN ESPACIO PARA TI</p>
+                    <h2>Bienvenida a <span>Alliance.</span></h2>
+                    <p class="description">
+                        Tu seguridad, tranquilidad y conexión,
+                        siempre contigo.
+                    </p>
+                </div>
+
+                <!-- DISPOSITIVO -->
+                <div class="device-card">
+                    <div class="device-info">
+                        <div>
+                            <p class="eyebrow">TU DISPOSITIVO</p>
+                            <h3>Alliance Wearable</h3>
+                        </div>
+
+                        <span class="connected">
+                            <span class="status-dot"></span>
+                            Prototipo físico
+                        </span>
+                    </div>
+
+                    <div class="wearable-visual">
+                        <div class="wearable-ring">
+                            <div class="wearable-center">✧</div>
+                        </div>
+                    </div>
+
+                    <div class="device-bottom">
+                        <div>
+                            <span class="small-label">Estado</span>
+                            <p>Consulta la conexión en Alerta</p>
+                        </div>
+
+                        <div class="battery-info">
+                            <span class="small-label">Batería</span>
+                            <p>Dato no disponible</p>
+                            <div class="battery-bar">
+                                <div class="battery-level"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="simulation-note">
+                        La conexión Bluetooth se realiza desde la sección Alerta.
+                    </p>
+                </div>
+
+                <!-- ACCESOS RAPIDOS -->
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">ACCESO RÁPIDO</p>
+                        <h3>¿Qué necesitas hoy?</h3>
+                    </div>
+                </div>
+
+                <div class="feature-grid">
+                    <button class="feature-card" data-page="ubicacion">
+                        <div class="feature-icon location-icon">⌖</div>
+                        <h4>Mi ubicación</h4>
+                        <p>Consulta la ubicación de este dispositivo.</p>
+                        <span class="feature-arrow">↗</span>
+                    </button>
+
+                    <button class="feature-card" data-page="contactos">
+                        <div class="feature-icon contact-icon">♡</div>
+                        <h4>Contactos de confianza</h4>
+                        <p>Tu círculo de personas de confianza.</p>
+                        <span class="feature-arrow">↗</span>
+                    </button>
+
+                    <button class="feature-card" data-page="alerta">
+                        <div class="feature-icon alert-icon">✧</div>
+                        <h4>Alerta de emergencia</h4>
+                        <p>Conecta tu dispositivo Alliance.</p>
+                        <span class="feature-arrow">↗</span>
+                    </button>
+                </div>
+
+                <div class="privacy-note">
+                    <span>✦</span>
+                    <p>Diseñado para brindarte confianza, conexión y tranquilidad.</p>
+                </div>
+            </section>
+
+            <!-- UBICACION -->
+            <section class="page" id="ubicacion">
+                <p class="eyebrow">ALLIANCE / UBICACIÓN</p>
+                <h2>Mi ubicación</h2>
+                <p class="description">
+                    Consulta la ubicación de este dispositivo.
+                </p>
+
+                <div class="map-placeholder">
+                    <div class="map-grid"></div>
+                    <div class="map-pin">📍</div>
+                    <div class="map-caption">Ubicación pendiente</div>
+                </div>
+
+                <div class="info-card">
+                    <h3>Compartir ubicación</h3>
+                    <p>
+                        En esta demostración puedes obtener la ubicación
+                        del teléfono. Todavía no se envía a tus contactos.
+                    </p>
+
+                    <button class="primary-button" id="share-location">
+                        Obtener mi ubicación
+                    </button>
+
+                    <p class="feedback" id="location-feedback"
+                       aria-live="polite"></p>
+                </div>
+            </section>
+
+            <!-- CONTACTOS -->
+            <section class="page" id="contactos">
+                <p class="eyebrow">ALLIANCE / CONTACTOS</p>
+                <h2>Contactos de confianza</h2>
+                <p class="description">
+                    Personas que formarían parte de tu círculo de confianza.
+                </p>
+
+                <div class="contacts-list">
+                    <div class="contact-card">
+                        <div class="contact-avatar">M</div>
+                        <div>
+                            <h4>Contacto 01</h4>
+                            <p>Contacto de confianza</p>
+                        </div>
+                        <span class="contact-status">●</span>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-avatar">L</div>
+                        <div>
+                            <h4>Contacto 02</h4>
+                            <p>Contacto de confianza</p>
+                        </div>
+                        <span class="contact-status">●</span>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-avatar">A</div>
+                        <div>
+                            <h4>Contacto 03</h4>
+                            <p>Contacto de confianza</p>
+                        </div>
+                        <span class="contact-status">●</span>
+                    </div>
+                </div>
+
+                <p class="simulation-note">
+                    Los contactos mostrados son ficticios y sirven como ejemplo.
+                </p>
+            </section>
+
+            <!-- ALERTA -->
+            <section class="page" id="alerta">
+                <p class="eyebrow">ALLIANCE / ALERTA</p>
+                <h2>Alerta de emergencia</h2>
+                <p class="description">
+                    Conecta tu dispositivo físico para recibir alertas
+                    mediante Bluetooth.
+                </p>
+
+                <div class="alert-card">
+                    <div class="alert-symbol">✧</div>
+
+                    <h3>Conexión con dispositivo físico</h3>
+
+                    <p>
+                        Conecta tu Alliance Wearable para recibir
+                        la señal del botón de emergencia.
+                    </p>
+
+                    <button class="primary-button" id="connect-device">
+                        Conectar dispositivo Alliance
+                    </button>
+
+                    <p class="feedback" id="ble-status"
+                       aria-live="polite">
+                        Dispositivo sin conectar.
+                    </p>
+
+                    <div class="divider"></div>
+
+                    <h3>Prueba de alerta</h3>
+
+                    <p>
+                        Puedes realizar una prueba visual desde la página
+                        sin activar el dispositivo físico.
+                    </p>
+
+                    <button class="emergency-button" id="simulate-alert">
+                        Probar alerta desde la página
+                    </button>
+
+                    <div id="alert-feedback"
+                         class="alert-feedback"
+                         aria-live="polite"></div>
+                </div>
+
+                <p class="simulation-note">
+                    La alerta física se recibe mediante Bluetooth.
+                    Esta demostración no envía SMS ni notificaciones
+                    automáticas a contactos.
+                </p>
+            </section>
+
+            <!-- MI ESPACIO -->
+            <section class="page" id="mi-espacio">
+                <div class="welcome">
+                    <span class="eyebrow">TU CUENTA / ALLIANCE</span>
+                    <h1>Mi espacio.</h1>
+                    <p>Administra tu cuenta y tus preferencias.</p>
+                </div>
+
+                <div class="account-card">
+                    <div class="account-avatar">A</div>
+                    <div class="account-info">
+                        <h2>Mi perfil</h2>
+                        <p>Usuario de Alliance</p>
+                        <span class="account-status">
+                            Cuenta activa · Simulación
+                        </span>
+                    </div>
+                </div>
+
+                <div class="account-grid">
+                    <div class="account-option">
+                        <span class="account-icon">✧</span>
+                        <h3>Mi dispositivo</h3>
+                        <p>Alliance Wearable</p>
+                        <span>Consulta su conexión en Alerta.</span>
+                    </div>
+
+                    <div class="account-option">
+                        <span class="account-icon">♡</span>
+                        <h3>Contactos de confianza</h3>
+                        <p>Personas que forman parte de tu red de apoyo.</p>
+                    </div>
+
+                    <div class="account-option">
+                        <span class="account-icon">♢</span>
+                        <h3>Privacidad y seguridad</h3>
+                        <p>Información sobre el uso y la privacidad de tu cuenta.</p>
+                    </div>
+
+                    <div class="account-option">
+                        <span class="account-icon">⚙</span>
+                        <h3>Configuración</h3>
+                        <p>Preferencias generales de Alliance.</p>
+                    </div>
+                </div>
+
+                <div class="account-note">
+                    <h3>Acerca de Alliance</h3>
+                    <p>
+                        Alliance busca brindarte seguridad, tranquilidad
+                        y conexión mediante tecnología integrada en
+                        objetos de uso cotidiano.
+                    </p>
+                    <span>Alliance · Tu seguridad, siempre contigo.</span>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- FUNCIONES JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
